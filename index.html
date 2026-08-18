@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Yam 🌸</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Pacifico&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <div class="stars" aria-hidden="true">
+      <span>✦</span><span>♡</span><span>✦</span><span>♡</span><span>✦</span>
+    </div>
+
+    <!-- Pantalla 1 -->
+    <section class="screen active" id="welcome">
+      <div class="card">
+        <div class="flower">🌸</div>
+        <p class="tiny-text">Un mensajito para ti</p>
+        <h1>Hola, <span>Yam</span> ✨</h1>
+        <p class="description">
+          Me dio mucho gusto conocerte hoy.<br />
+          Espero que podamos hablar más y conocernos poquito a poquito. 💗
+        </p>
+        <button class="main-button" id="continueBtn">
+          Continuar <span>→</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Pantalla 2 -->
+    <section class="screen" id="question">
+      <div class="card question-card">
+        <div class="cloud">☁️</div>
+        <p class="tiny-text">Pregunta importante...</p>
+        <h1>¿Quieres ser mi amiga? 🩵</h1>
+        <p class="description">Prometo que será bonito conocernos más.</p>
+
+        <div class="button-area" id="buttonArea">
+          <button class="yes-button" id="yesBtn">¡Sí! 💕</button>
+          <button class="no-button" id="noBtn">No</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pantalla 3 -->
+    <section class="screen" id="success">
+      <canvas id="confettiCanvas"></canvas>
+
+      <div class="card success-card">
+        <div class="celebration">🎉</div>
+        <p class="tiny-text">¡Qué bonito!</p>
+        <h1>Yeeii ✨</h1>
+        <p class="description">
+          Me hace feliz que podamos ser amigos.<br />
+          Ahora mándame un mensajito. 🌸
+        </p>
+
+        <a
+          class="whatsapp-button"
+          href="https://wa.me/526632959379?text=Hola%21%20%F0%9F%8C%B8"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span>💬</span> Mándame mensaje por WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
